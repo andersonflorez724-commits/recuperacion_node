@@ -1,0 +1,14 @@
+﻿.env.example
+.gitignore
+PROMPT.md
+README.md
+evidencias/README.md
+evidencias/npm-publish-con-gitignore.txt
+evidencias/npm-publish-sin-gitignore.txt
+package-lock.json
+package.json
+src/errores.js
+src/index.js
+src/mundo.js
+src/verso.js
+src/voz.js

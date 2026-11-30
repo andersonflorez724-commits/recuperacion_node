@@ -1,0 +1,33 @@
+﻿node.exe : npm notice
+En línea: 1 Carácter: 1
++ & "C:\Program Files\nodejs/node.exe" "C:\Users\ander\AppData\Roaming\ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm notice:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+npm notice package: versos-ia@1.0.0
+npm notice Tarball Contents
+npm notice 606B .env
+npm notice 479B .env.example
+npm notice 41B .gitignore.off
+npm notice 6.1kB PROMPT.md
+npm notice 9.6kB README.md
+npm notice 1.3kB evidencias/npm-publish-con-gitignore.txt
+npm notice 458B package.json
+npm notice 1.8kB src/errores.js
+npm notice 2.2kB src/index.js
+npm notice 2.4kB src/mundo.js
+npm notice 2.9kB src/verso.js
+npm notice 2.2kB src/voz.js
+npm notice Tarball Details
+npm notice name: versos-ia
+npm notice version: 1.0.0
+npm notice filename: versos-ia-1.0.0.tgz
+npm notice package size: 11.0 kB
+npm notice unpacked size: 30.2 kB
+npm notice shasum: 18620e046f05b1b121c4636aa561f81af636d96e
+npm notice integrity: sha512-XRFhm/QaOBJ2d[...]rQ9eoCWHCTtwg==
+npm notice total files: 12
+npm notice
+npm notice Publishing to https://registry.npmjs.org/ with tag latest and default access (dry-run)
++ versos-ia@1.0.0
